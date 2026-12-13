@@ -1,0 +1,14 @@
+.venv/
+.checkpoints/
+.ruff_cache/
+__pycache__/
+.env
+*.zip
+agent-trace/
+submission-stage/
+verify-*/
+/log.txt
+/*.jpg
+/*.csv
+/*.jsonl
+code/evaluation/traces.jsonl
